@@ -68,11 +68,11 @@ But we can make a more efficient version (For VLSI Circuits, less complexxity fo
 $$
 \begin{aligned}
 &\overline{Cout} = \overline{A \cdot B + B \cdot Cin + A \cdot Cin} \\
-&\text{Sum} = Cin \cdot \overline{Cout} + B \cdot \overline{Cout} + \overline{A} \cdot \overline{Cout} + A \cdot B \cdot Cin
+&\text{Sum} = Cin \cdot \overline{Cout} + B \cdot \overline{Cout} + A \cdot \overline{Cout} + A \cdot B \cdot Cin
 \end{aligned}
 $$
 
-But for the sake of simplicity and fast output, i will assume that verilog is already efficient with multi XOR operations— will stick to the previous equation.
+But for the sake of simplicity and fast output— will stick to the previous equation.
 
 Download the Repo/Files and then follow these instructions
 
