@@ -75,9 +75,10 @@ $$
 
 But for the sake of simplicity and fast output— will stick to the previous equation.
 
+### To run it on your system (Linux)
 Download the Repo/Files and then follow these instructions
 
-Navigate to Current Directory and execute the follwing for <u>**linux shell**</u>:
+Navigate to Current Directory and execute the follwing in any <u>**linux shell**</u>:
 ```shell
 iverilog -o fulladd testbenchfull.v fulladder.v
 sleep 1
