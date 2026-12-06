@@ -6,7 +6,7 @@ wire Sum, Carry;
 Halfadd uut (.A(A), .B(B), .Sum(Sum), .Carry(Carry));
 initial begin
     $dumpfile("Halfadder.vcd");
-    $dumpvars(0, testbenchhalf);
+    $dumpvars(1, testbenchhalf);
     $monitor("Time=%0t | A=%b | B=%b | Sum=%b | Carry=%b", $time, A, B, Sum, Carry);
     A=0;B=0; #10;
     A=0;B=1; #10;
