@@ -64,9 +64,11 @@ Truth table for Full Adder
 
 But we can make a more efficient version (For VLSI Circuits, less complexxity for NAND/NOR gates) using
 
+> Note: github isnt able to render the "overline" Tex fonting properly, the equation below WILL look wrong on github, please check accordingly either using google or download the Readme file and prewview it on VSCode using TeX Compiler
+
 $$
 \begin{aligned}
-&\overline{\mathrm{Cout}} = \overline{A \cdot B + B \cdot Cin + A \cdot Cin} \\
+&\overline{Cout} = \overline{A \cdot B + B \cdot Cin + A \cdot Cin} \\
 &\text{Sum} = Cin \cdot \overline{Cout} + B \cdot \overline{Cout} + A \cdot \overline{Cout} + A \cdot B \cdot Cin
 \end{aligned}
 $$
