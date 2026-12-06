@@ -17,7 +17,6 @@ $$
 $$
 
 
-
 With the Truth table being:
 
 |Input A|Input B|Sum|Carry|
@@ -67,7 +66,7 @@ But we can make a more efficient version (For VLSI Circuits, less complexxity fo
 
 $$
 \begin{aligned}
-&\overline{Cout} = \overline{A \cdot B + B \cdot Cin + A \cdot Cin} \\
+&\overline{\text{Cout}} = \overline{A \cdot B + B \cdot Cin + A \cdot Cin} \\
 &\text{Sum} = Cin \cdot \overline{Cout} + B \cdot \overline{Cout} + A \cdot \overline{Cout} + A \cdot B \cdot Cin
 \end{aligned}
 $$
