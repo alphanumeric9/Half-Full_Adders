@@ -64,7 +64,7 @@ Truth table for Full Adder
 
 But we can make a more efficient version (For VLSI Circuits, less complexxity for NAND/NOR gates) using
 
-> Note: github isnt able to render the "overline" Tex fonting properly, the equation below WILL look wrong on github, please check accordingly either using google or download the Readme file and prewview it on VSCode using TeX Compiler
+> Note: github isnt able to render the "overline" Tex properly, the equation below WILL look wrong on github, please check accordingly either using google or download the Readme file and preview it on VSCode using a TeX Compiler
 
 $$
 \begin{aligned}
